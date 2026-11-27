@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RencanaKu — Indonesia Household Budget Planner</title>
+<meta name="description" content="A household budget planner built for Indonesian incomes: plan by category, compare with the 50/30/20 rule and BPS benchmarks, and build an emergency fund.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="site-head">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">R</span>
+      <div>
+        <h1>RencanaKu</h1>
+        <p>Indonesia Household Budget Planner</p>
+      </div>
+    </div>
+    <p class="tagline">Give every rupiah a job — planned on real Indonesian wages and BPS benchmarks.</p>
+  </header>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/plan" data-route="plan">Planner</a>
+    <a href="#/rules" data-route="rules">50/30/20 Check</a>
+    <a href="#/safety" data-route="safety">Emergency Fund</a>
+    <a href="#/data" data-route="data">Benchmarks</a>
+    <a href="#/summary" data-route="summary">Summary</a>
+  </nav>
+  <main id="view"></main>
+  <footer class="site-foot">
+    <p>RencanaKu is a planning tool, not financial advice. Wage figures: 2025 minimum-wage
+    decrees (Kemnaker compilation). Benchmarks: BPS (Statistics Indonesia), Susenas March 2025
+    and Susenas 2024. Your plan is stored only in this browser.</p>
+  </footer>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
